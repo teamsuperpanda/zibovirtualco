@@ -156,6 +156,10 @@ Note: Once the APU GEN is on the bus, shut down engine 1
 | FLIGHT DIRECTORS         | OFF        |
 | ANTI COLLISION light     | OFF        | Once N2 is below 15%                      |
 
+## License
+
+PolyForm Noncommercial 1.0.0 - see [`LICENSE`](LICENSE). Free for hobby, personal, educational, and noncommercial use. Commercial use, rebranding, or resale is not permitted.
+
 ## Development
 
 Open a Github Issue for any suggestions or issues.
